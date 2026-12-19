@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>hex_ik</name>
+  <version>0.1.0</version>
+  <description>
+    Analytical 3-DOF IK/FK for the hex2 hexapod leg (coxa yaw / femur pitch /
+    tibia pitch). hex_ik_node converts hex_msgs/FootTargets to
+    hex_msgs/JointCommands, parsing leg geometry from robot_description at
+    runtime. joint_commands_to_trajectory bridges JointCommands to
+    trajectory_msgs/JointTrajectory for the existing hex_trajectory_controller
+    (hex_gazebo) without renaming any existing joint or controller.
+  </description>
+  <maintainer email="dev@example.com">dev</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>builtin_interfaces</depend>
+  <depend>hex_msgs</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

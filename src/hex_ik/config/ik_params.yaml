@@ -1,0 +1,19 @@
+# hex_ik_node / joint_commands_to_trajectory parameters.
+hex_ik_node:
+  ros__parameters:
+    # Foot-tip offset in the tibia LINK frame. mechanical_params.xacro
+    # documents this exact value cannot be parsed from robot_description
+    # (traced to the tibia collision sphere in that file, tibia_foot_xyz
+    # property) -- copied here explicitly. Re-copy if that property changes.
+    tibia_foot_xyz: [-0.0467, 0.0003, -0.1447]
+    fk_tolerance_m: 0.0001
+    foot_targets_topic: "foot_targets"
+    joint_commands_topic: "joint_commands"
+
+joint_commands_to_trajectory:
+  ros__parameters:
+    joint_commands_topic: "joint_commands"
+    # hex_trajectory_controller: existing controller, see
+    # hex_gazebo/config/controllers.yaml -- not renamed.
+    trajectory_topic: "/hex_trajectory_controller/joint_trajectory"
+    point_time_from_start_sec: 0.1
