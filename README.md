@@ -94,17 +94,19 @@ hex2 is a software stack for a hexapod built from real CAD (Fusion 360) geometry
 
 | CAD render | Gazebo simulation |
 |---|---|
-| ![CAD isometric view](docs/image/hex_isometric.png) | ![Gazebo simulation](docs/image/hex_gazebo.png) |
+| ![CAD isometric view](docs/images/hex_isometric.png) | ![Gazebo simulation](docs/images/hex_gazebo.png) |
 
 | RViz + TF + LiDAR + SLAM | SLAM map |
 |---|---|
-| ![RViz view](docs/image/hex_rviz.png) | ![SLAM map](docs/map/slam_map.png) |
+| ![RViz view](docs/images/hex_rviz.png) | ![SLAM map](docs/map/slam_map.png) |
 
 **Videos**
 
-▶️ [Stand-up in Gazebo](docs/videos/hex_gzsim.mp4)
+▶️ Stand-up in Gazebo
 
-> To get an inline player on the README page, open the README editor on GitHub, drag `hex_gzsim.mp4` into it, and paste the generated `https://github.com/user-attachments/...` link on its own line. GitHub does not play `<video>` tags that point to repo files.
+
+https://github.com/user-attachments/assets/49b7b5d7-516e-47fc-92ee-5b10f14a04dc
+
 
 ## 2.3 Technical specification
 
